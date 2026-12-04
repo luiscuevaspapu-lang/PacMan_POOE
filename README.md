@@ -39,4 +39,60 @@ El jugador controla a Pac-Man con las flechas del teclado y debe comerse todos l
 - **Encapsulamiento:** todos los atributos son privados y se acceden con getters y setters.
 - **Herencia:** `Elemento → Personaje → Fantasma → Fantasma1...Fantasma5`. También `Pared`, `Punto`, `Tunel` y `Pacman`. `Juego` hereda de `JPanel`.
 - **Interfaces:** `Juego` implementa `ActionListener` (ciclo del juego) y `KeyListener` (teclado).
-- **Polimorfismo:** el juego mueve a todos los fantasmas con `f.mover()` y dibuja todo con
+- **Polimorfismo:** el juego mueve a todos los fantasmas con `f.mover()` y dibuja todo con `e.dibujar(g)` sin saber el tipo exacto de cada objeto. Para agregar un fantasma nuevo solo se crea una clase que herede de `Fantasma`; la clase `Juego` no cambia.
+
+## Estructura del proyecto
+
+```
+src/paqueteproyecto/   Código fuente (.java) e imágenes del juego (.png)
+docs/                  Diagramas, documentación y presentación
+```
+
+## Requisitos
+
+- Java JDK 17 o superior.
+- Eclipse IDE (recomendado) u otro IDE de Java.
+
+## Instalación y ejecución
+
+### En Eclipse
+1. Descarga el repositorio: botón verde **Code → Download ZIP** y descomprímelo.
+2. En Eclipse: **File → New → Java Project**, ponle un nombre y dale **Finish**.
+3. Copia la carpeta `paqueteproyecto` (de `src/`) dentro de la carpeta `src` del proyecto nuevo, con todo e imágenes.
+4. Clic derecho en el proyecto → **Refresh**.
+5. Abre `PruebaJuego.java` y dale **Run**.
+
+> Si el proyecto tiene `module-info.java`, debe incluir la línea `requires java.desktop;`.
+
+### Desde la terminal
+En la carpeta del proyecto:
+```
+javac -encoding UTF-8 -d bin src/paqueteproyecto/*.java
+cp src/paqueteproyecto/*.png bin/paqueteproyecto/
+java -cp bin paqueteproyecto.PruebaJuego
+```
+En Windows, cambia `cp` por `copy` y usa `\` en lugar de `/`.
+
+## Controles
+
+| Tecla | Acción |
+|---|---|
+| ↑ ↓ ← → | Mover a Pac-Man |
+| Cualquier tecla | Empezar otra partida al ganar o perder |
+
+## Diagramas
+
+La explicación de cada diagrama está en [`docs/documentacion.md`](docs/documentacion.md).
+
+### Diagrama de clases
+![Diagrama de clases](docs/clases.png)
+
+### Diagrama de flujo del juego
+![Diagrama de flujo](docs/flujo_ciclo.png)
+
+### Movimiento de un fantasma
+![Movimiento de un fantasma](docs/flujo_fantasma.png)
+
+## Presentación
+
+La presentación final está en la carpeta [`docs`](docs).
