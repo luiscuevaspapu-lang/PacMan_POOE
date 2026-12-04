@@ -14,7 +14,7 @@ Muestra las 15 clases del proyecto y cómo se relacionan.
 - **Composición:** `Juego` tiene un `Mapa`, y `Mapa` crea y guarda las paredes, puntos, túneles, a Pacman y a los fantasmas.
 - **Clases nuevas:** `Tunel`, `Fantasma3`, `Fantasma4` y `Fantasma5`.
 
-![Diagrama de clases](diagramas/clases.png)
+![Diagrama de clases](clases.png)
 
 ---
 
@@ -30,7 +30,7 @@ Muestra lo que pasa en cada vuelta del ciclo del juego, que se repite cada 50 mi
 
 Los pasos en morado usan **polimorfismo**: el juego llama al mismo método en todos los objetos y cada uno responde a su manera.
 
-![Diagrama de flujo del juego](diagramas/flujo_ciclo.png)
+![Diagrama de flujo del juego](flujo_ciclo.png)
 
 ---
 
@@ -51,4 +51,4 @@ Muestra el método `mover()` de la clase `Fantasma`, que es igual para los 5 fan
 
 Para agregar un fantasma nuevo solo se crea una clase que herede de `Fantasma` y escriba su `elegirDireccion()`. La clase `Juego` no cambia.
 
-![Movimiento de un fantasma](diagramas/flujo_fantasma.png)
+![Movimiento de un fantasma](flujo_fantasma.png)
