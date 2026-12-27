@@ -3,6 +3,7 @@
 Versión del clásico Pac-Man hecha en Java con Swing, aplicando los conceptos de la Programación Orientada a Objetos.
 
 **Autor:** Luis David Cuevas Cortes 
+
 **Materia:** Programación Orientada a Objetos  
 **Escuela:** UAEM
 
